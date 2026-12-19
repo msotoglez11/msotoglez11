@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi there, I'm Miguel
 
-<!--
-**msotoglez11/msotoglez11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science master's student at the **University of New Hampshire**, focusing on **AI and Cybersecurity**, 
+and an NCAA D1 soccer player. 
+Graduated with Bachelor's in Computer Science, magna cum laude, Queens College (CUNY)
 
-Here are some ideas to get you started:
+### Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Full circle** (https://github.com/msotoglez11/full-circle): An AI soccer training app that generates meal plans and training plans with Google Gemini
+- **Dictionary Data Management System** (https://github.com/msotoglez11/CSCI370-proj): Java Swing app that scrapes Wiktionary, with role-based logins and PBKDF2 password hashing
+- **Portfolio Website**(https://msotoglez11.github.io): hand-built HTML, CSS, and JavaScript
+
+📫 miguelsotogonzalezmaga@gmail.com · 🌐 [msotoglez11.github.io](https://msotoglez11.github.io)
+
+
